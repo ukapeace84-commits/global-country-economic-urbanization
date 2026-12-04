@@ -70,3 +70,5 @@ Dashboard & Data Analysis (dashboard/) — [SarahTarek, Musoki Brendaly, Rachael
 Builds visual dashboards, analyzes trends, and presents detailed chart findings.
 PowerPoint Presentation (presentation/) — Gideon Silas, Basirat Oloba:
 Prepares defense slides walking the panel through project purpose, visual findings, and conclusions.
+
+![Dashboard preview](eco.png)
