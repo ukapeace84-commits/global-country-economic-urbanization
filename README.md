@@ -73,3 +73,4 @@ Builds visual dashboards, analyzes trends, and presents detailed chart findings.
 Prepares defense slides walking the panel through project purpose, visual findings, and conclusions.
 
 ![Dashboard preview](eco.png)
+![Second Dashboard](72550c45-ec1f-4eba-b02e-6160f9996571.jfif)
